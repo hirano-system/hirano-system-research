@@ -1,6 +1,13 @@
 #  Outcome-based, Success-fee-based, and knowledge-intensive System Development Research by Hirano System Design Office and Naohiko Hirano
 
-***[日本語版 README](https://hirano-system.github.io/hirano-system-research/index-ja.html)*
+
+## 日本語版 / Japanese Version
+
+**平野システム設計事務所 平野直彦**
+
+成果・成功報酬・知識集約型のシステム開発、IT投資評価、AI活用に関する研究を公開しています。
+
+***[日本語版 はこちら](https://hirano-system.github.io/hirano-system-research/index-ja.html)*
 
 
 
