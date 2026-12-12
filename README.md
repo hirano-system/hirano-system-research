@@ -290,6 +290,7 @@ AIエージェントやデータ分析などを利用して、**IT投資やシ�
 - **1994年**　システム開発研究資料
     * [日本語版 PDF](０１最高のシステムエンジニアリングを目指して１９９４_正しい向き.pdf)
     * [English Edition PDF](1994_Systems_Engineering_Toward_Excellence_English_Edition_FINAL.pdf)
+    * [Zenodo DOI（研究資料の登録先）](https://doi.org/10.5281/zenodo.25119042)
 - **2001年**　成功報酬型ソフト開発事業
     * [日本語版 PDF](０２成功報酬型システム開発事業プラン２００１_正しい向き.pdf)
     * [English Edition PDF](Success_Fee_Software_Development_Business_Plan_2001_English_with_Original_Figures.pdf)
