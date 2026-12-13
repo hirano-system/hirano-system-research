@@ -294,16 +294,19 @@ AIエージェントやデータ分析などを利用して、**IT投資やシ�
 - **2001年**　成功報酬型ソフト開発事業
     * [日本語版 PDF](０２成功報酬型システム開発事業プラン２００１_正しい向き.pdf)
     * [English Edition PDF](Success_Fee_Software_Development_Business_Plan_2001_English_with_Original_Figures.pdf)
-- **2018年**　研究成果・発表資料
+    * [Zenodo DOI（研究資料の登録先）](https://doi.org/10.5281/zenodo.25145126)
+  - **2018年**　研究成果・発表資料
   - [成功報酬型システム開発事業要約（2018年3月14日）](成功報酬型システム開発事業要約２０１８年３月１４日.pdf)
   - [成功報酬型システム開発事業（2018年3月14日）](成功報酬型システム開発事業２０１８年３月１４日.pdf)
   - [Success-Based System Development Business Summary — March 14, 2018](Success-Based-System-Development-Business-Summary-2018-03-14-English.pdf)
   - [Success-Based System Development Business Plan — March 14, 2018](Success-Based-System-Development-Business-Plan-2018-03-14-English-Japanese-Reference.pdf)
+  - [Zenodo DOI（研究資料の登録先）](https://doi.org/10.5281/zenodo.25147118)
 - **2022年**　成功報酬型システム開発／IT投資評価事業プラン
   - [成功報酬型システム開発事業とＩＴ投資アセスメント（評価）事業要約（2022年3月24日）](成功報酬型システム開発事業とＩＴ投資アセスメント（評価）事業要約２０２２年３月２４日.pdf)
   - [成功報酬型システム開発とＩＴ投資評価（アセスメント）事業（2022年3月24日）](成功報酬型システム開発とＩＴ投資評価（アセスメント）事業（２０２２年３月２４日）.pdf)
   - [Success-Based System Development and IT Investment Assessment — Summary (March 24, 2022)](Success-Based-System-Development-and-IT-Investment-Assessment__Summary_2022-03-24_EN.pdf)
   - [Success-Based System Development and IT Investment Assessment — Business Plan (March 24, 2022)](Success-Based-System-Development-and-IT-Investment-Assessment_2022-03-24_EN.pdf)
+  - [Zenodo DOI（研究資料の登録先）](https://doi.org/10.5281/zenodo.25149017)
 - **その他**　研究の過程で作成した資料
 
 資料については、可能な範囲で順次掲載します。
