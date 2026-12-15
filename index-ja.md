@@ -308,9 +308,9 @@ AIエージェントやデータ分析などを利用して、**IT投資やシ�
   - [Success-Based System Development and IT Investment Assessment — Business Plan (March 24, 2022)](Success-Based-System-Development-and-IT-Investment-Assessment_2022-03-24_EN.pdf)
   - [Zenodo DOI（研究資料の登録先）](https://doi.org/10.5281/zenodo.25149017)
 - **2026年**　総括論文：成功報酬型システム開発とIT投資評価に関する研究の変遷
-   * [日本語版 論文紹介](research-paper-2026-ja.html)
-   * [English Edition – Research Paper](research-paper-2026-en.html)
-   * [Zenodo DOI（論文公開先）](https://doi.org/10.5281/zenodo.25189457)
+  - [日本語版 論文紹介](research-paper-2026-ja.html)
+  - [English Edition – Research Paper](research-paper-2026-en.html)
+  - [Zenodo DOI（論文公開先）](https://doi.org/10.5281/zenodo.25189457)
 - **その他**　研究の過程で作成した資料
 
 資料については、可能な範囲で順次掲載します。
