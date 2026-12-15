@@ -320,6 +320,10 @@ This repository will organize and publish materials created during the research 
   - [成功報酬型システム開発事業とＩＴ投資アセスメント（評価）事業要約（2022年3月24日）](成功報酬型システム開発事業とＩＴ投資アセスメント（評価）事業要約２０２２年３月２４日.pdf)
   - [成功報酬型システム開発とＩＴ投資評価（アセスメント）事業（2022年3月24日）](成功報酬型システム開発とＩＴ投資評価（アセスメント）事業（２０２２年３月２４日）.pdf)
   - [Zenodo DOI (Research Record)](https://doi.org/10.5281/zenodo.25149017)
+- **2026** — Comprehensive Research Paper: The Evolution of Success-Based Systems Development and IT Investment Assessment
+  - [Japanese Edition – Research Paper](research-paper-2026-ja.html)
+  - [English Edition – Research Paper](research-paper-2026-en.html)
+  - [Zenodo DOI (Research Publication)](https://doi.org/10.5281/zenodo.25189457)
 
 ### Other materials created during the research process
 
